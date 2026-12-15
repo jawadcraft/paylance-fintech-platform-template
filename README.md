@@ -1,5 +1,8 @@
 # PAYLANCE
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/paylance-fintech-platform-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/paylance-fintech-platform-template).
+
 **A free, open-source fintech dashboard and digital banking website template.**
 Built with Next.js, TypeScript, Tailwind CSS, Framer Motion, GSAP, Recharts,
 React Hook Form + Zod and Zustand.
@@ -193,3 +196,11 @@ is genuinely appreciated.
 
 Third-party assets (fonts, icons, imagery) are documented in
 [ASSET-LICENSES.md](./ASSET-LICENSES.md).
+
+---
+
+## License and asset ownership
+
+The source code is MIT licensed - see [LICENSE](LICENSE).
+
+All custom resources - imagery, brand marks, editorial content and other original assets - are the property of Paylance and are licensed by [Jawad Iftikhar](https://www.jawadiftikhar.com). They are not covered by the MIT license and may not be reused without written permission.

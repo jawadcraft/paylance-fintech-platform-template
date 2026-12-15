@@ -8,3 +8,10 @@ npm-debug.log*
 .env*.local
 .vercel
 *.tsbuildinfo
+
+# --- standard ignores ---
+dist/
+.env
+*.log
+.playwright-mcp/
+.git__nested_bak/

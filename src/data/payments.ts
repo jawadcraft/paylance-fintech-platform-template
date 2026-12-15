@@ -16,10 +16,10 @@ export type Transfer = {
 };
 
 export const recipients: Recipient[] = [
-  { id: "rcp-1", name: "Maya Chen", detail: "maya@fieldnote.co", bank: "MONTRA", favorite: true },
+  { id: "rcp-1", name: "Maya Chen", detail: "maya@fieldnote.co", bank: "PAYLANCE", favorite: true },
   { id: "rcp-2", name: "Halcyon Studio", detail: "billing@halcyon.studio", bank: "First Meridian", favorite: true },
   { id: "rcp-3", name: "Noah Williams", detail: "noah.w@gmail.com", bank: "Northline Bank", favorite: false },
-  { id: "rcp-4", name: "Aurelle Home", detail: "accounts@aurelle.home", bank: "MONTRA", favorite: false },
+  { id: "rcp-4", name: "Aurelle Home", detail: "accounts@aurelle.home", bank: "PAYLANCE", favorite: false },
   { id: "rcp-5", name: "Priya Raman", detail: "priya@raman.design", bank: "Crescent Credit Union", favorite: false },
 ];
 

@@ -25,7 +25,7 @@ export function DashboardShell({ children }: { children: ReactNode }) {
         </main>
         <footer className="dash-footer">
           <div className="dash-footer__inner">
-            <span>MONTRA demo workspace · Illustrative data only</span>
+            <span>PAYLANCE demo workspace · Illustrative data only</span>
             <span>No real bank accounts connected · No money moves</span>
           </div>
         </footer>

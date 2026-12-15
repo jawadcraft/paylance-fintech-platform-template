@@ -1,4 +1,4 @@
-# MONTRA · Vanilla CSS migration guide
+# PAYLANCE · Vanilla CSS migration guide
 
 This project is migrating from Tailwind CSS to hand-written vanilla CSS.
 **No Tailwind or Bootstrap class may remain in the markup.**

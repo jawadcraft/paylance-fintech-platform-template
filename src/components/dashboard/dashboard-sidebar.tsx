@@ -40,7 +40,7 @@ export function DashboardSidebar() {
     >
       <div className="dash-sidebar__head">
         {sidebarCollapsed ? (
-          <Link href="/dashboard" aria-label="MONTRA dashboard">
+          <Link href="/dashboard" aria-label="PAYLANCE dashboard">
             <LogoMark className="dash-sidebar__mark" />
           </Link>
         ) : (

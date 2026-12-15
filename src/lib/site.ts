@@ -1,12 +1,12 @@
 export const site = {
-  name: "MONTRA",
+  name: "PAYLANCE",
   tagline: "Digital banking, in clearer view.",
   description:
-    "MONTRA is a free, open-source fintech dashboard and digital banking website template for individuals, freelancers and teams. Accounts, cards, budgets, payments and financial insight in one calm place.",
+    "PAYLANCE is a free, open-source fintech dashboard and digital banking website template for individuals, freelancers and teams. Accounts, cards, budgets, payments and financial insight in one calm place.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  githubRepo: "https://github.com/jawadiftikhar-dev/montra-fintech-platform",
-  email: "hello@montra.pk",
-  support: "support@montra.pk",
+  githubRepo: "https://github.com/jawadcraft/paylance-fintech-platform-template",
+  email: "hello@paylance.pk",
+  support: "support@paylance.pk",
   phone: "+92 (42) 555 0142",
   address: "Office 402, Gulberg III, Lahore, Punjab 54000, Pakistan",
   hours: "Mon–Fri · 09:00–18:00 PKT",

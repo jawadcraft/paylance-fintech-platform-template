@@ -5,7 +5,7 @@ import { Sparkline } from "@/components/charts/sparkline";
 export const metadata: Metadata = {
   title: "Sign in",
   description:
-    "Sign in to your MONTRA workspace to manage accounts, cards, budgets and payments.",
+    "Sign in to your PAYLANCE workspace to manage accounts, cards, budgets and payments.",
   alternates: { canonical: "/login" },
 };
 
@@ -27,7 +27,7 @@ export default function LoginPage() {
 
             <p className="auth-brand__kicker">
               <span className="auth-brand__dot" aria-hidden />
-              MONTRA workspace
+              PAYLANCE workspace
             </p>
 
             <div className="auth-brand__quote-wrap">

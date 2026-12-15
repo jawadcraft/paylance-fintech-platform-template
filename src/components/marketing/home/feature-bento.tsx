@@ -150,7 +150,7 @@ export function FeatureBento() {
             </TileBody>
             <div className="home-bento__card">
               <div className="home-bento__card-head">
-                <span className="home-bento__card-brand">MONTRA</span>
+                <span className="home-bento__card-brand">PAYLANCE</span>
                 <span className="home-bento__card-kind">Virtual</span>
               </div>
               <p className="home-bento__card-number tabular">

@@ -18,7 +18,7 @@ export const accounts: Account[] = [
   {
     id: "acc-checking",
     name: "Everyday Checking",
-    institution: "MONTRA",
+    institution: "PAYLANCE",
     type: "checking",
     last4: "4021",
     balance: 3494490,
@@ -31,7 +31,7 @@ export const accounts: Account[] = [
   {
     id: "acc-savings",
     name: "High-Yield Savings",
-    institution: "MONTRA",
+    institution: "PAYLANCE",
     type: "savings",
     last4: "7734",
     balance: 13510000,
@@ -44,7 +44,7 @@ export const accounts: Account[] = [
   {
     id: "acc-business",
     name: "Business Operating",
-    institution: "MONTRA",
+    institution: "PAYLANCE",
     type: "business",
     last4: "1188",
     balance: 6695010,
@@ -57,7 +57,7 @@ export const accounts: Account[] = [
   {
     id: "acc-investment",
     name: "Investment Portfolio",
-    institution: "MONTRA Invest",
+    institution: "PAYLANCE Invest",
     type: "investment",
     last4: "5560",
     balance: 12370428,

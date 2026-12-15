@@ -19,7 +19,7 @@ export default function GlobalError({
   return (
     <div className="app-error">
       <div className="app-error__inner">
-        <p className="app-error__eyebrow">MONTRA · Something broke</p>
+        <p className="app-error__eyebrow">PAYLANCE · Something broke</p>
         <div className="app-error__card">
           <ErrorState
             title="This view could not load"

@@ -19,7 +19,7 @@ export function StudioBand() {
               <p className="home-studio__quote">
                 Designed for the desk you actually have.
               </p>
-              <span className="home-studio__tag">MONTRA · 2026</span>
+              <span className="home-studio__tag">PAYLANCE · 2026</span>
             </figcaption>
           </div>
         </figure>

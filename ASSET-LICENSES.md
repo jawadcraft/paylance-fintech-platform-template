@@ -1,11 +1,11 @@
 # Asset licences
 
-MONTRA · © 2026 Jawad Iftikhar. This file records the ownership and licence of
+PAYLANCE · © 2026 Jawad Iftikhar. This file records the ownership and licence of
 every non-code asset used in this project.
 
 ## Images & photography
 
-All photographic imagery in `public/images` was created for the MONTRA project
+All photographic imagery in `public/images` was created for the PAYLANCE project
 by **Jawad Iftikhar**. © 2026 Jawad Iftikhar. All rights reserved.
 
 These images may not be redistributed, resold or reused outside this project
@@ -13,7 +13,7 @@ without written permission.
 
 ## Brand assets
 
-The MONTRA name, wordmark, the "M" logo mark, the favicon/icon, and the Open
+The PAYLANCE name, wordmark, the "M" logo mark, the favicon/icon, and the Open
 Graph artwork are original custom assets created for this project.
 © 2026 Jawad Iftikhar. All rights reserved.
 
@@ -48,7 +48,7 @@ Zod (MIT), Lucide (ISC) and clsx (MIT).
 
 ## Everything else
 
-Any asset not listed above is original work created for MONTRA. If an asset is
+Any asset not listed above is original work created for PAYLANCE. If an asset is
 custom-made, © 2026 Jawad Iftikhar, all rights reserved. If a third-party asset
 is ever added, its licence and attribution must be recorded here before it is
 committed.

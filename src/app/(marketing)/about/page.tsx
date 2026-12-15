@@ -10,7 +10,7 @@ import { asset } from "@/lib/asset";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "MONTRA is building the calm layer of money: a digital banking workspace for people and teams who want fewer dashboards and clearer answers.",
+    "PAYLANCE is building the calm layer of money: a digital banking workspace for people and teams who want fewer dashboards and clearer answers.",
   alternates: { canonical: "/about" },
 };
 
@@ -68,7 +68,7 @@ export default function AboutPage() {
         <div className="shell">
           <div className="about-hero__eyebrow">
             <span className="about-hero__eyebrow-dot" aria-hidden />
-            About MONTRA
+            About PAYLANCE
           </div>
           <h1 className="about-hero__title display-lg">
             We&apos;re building the
@@ -77,7 +77,7 @@ export default function AboutPage() {
           </h1>
           <div className="about-hero__ledger-row">
             <p className="about-hero__lede">
-              MONTRA is a digital banking workspace for people who are tired of
+              PAYLANCE is a digital banking workspace for people who are tired of
               maintaining tools instead of understanding their money. One
               place for accounts, cards, budgets, payments and the business
               next to your life.
@@ -125,7 +125,7 @@ export default function AboutPage() {
           <div className="about-story__body">
             <Reveal>
               <p className="about-story__text about-story__text--lead">
-                MONTRA began with a small, specific frustration: the money tools
+                PAYLANCE began with a small, specific frustration: the money tools
                 we used made us feel less informed than the bank statements
                 they were supposed to replace. Every app had its own version of
                 the balance. None of them agreed. The spreadsheets were more

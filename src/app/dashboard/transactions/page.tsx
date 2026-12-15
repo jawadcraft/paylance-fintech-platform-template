@@ -110,7 +110,7 @@ export default function TransactionsPage() {
   }
 
   function exportFiltered() {
-    downloadCsv("montra-transactions.csv", [
+    downloadCsv("paylance-transactions.csv", [
       ["Date", "Merchant", "Category", "Account", "Method", "Status", "Amount"],
       ...filtered.map((tx) => [
         tx.date,

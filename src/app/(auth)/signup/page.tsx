@@ -4,7 +4,7 @@ import { SignupForm } from "@/components/auth/signup-form";
 export const metadata: Metadata = {
   title: "Create account",
   description:
-    "Create a MONTRA account. Start free with accounts, budgets, virtual cards and a clear financial overview.",
+    "Create a PAYLANCE account. Start free with accounts, budgets, virtual cards and a clear financial overview.",
   alternates: { canonical: "/signup" },
 };
 
@@ -24,7 +24,7 @@ export default function SignupPage() {
               <div className="auth-brand__ring auth-brand__ring--outer" />
               <div className="auth-brand__ring auth-brand__ring--mid" />
               <span className="auth-brand__monogram">
-                M
+                P
               </span>
             </div>
 

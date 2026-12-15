@@ -61,7 +61,7 @@ export default async function BlogPostPage({
     description: post.excerpt,
     datePublished: post.date,
     author: { "@type": "Person", name: post.author.name },
-    publisher: { "@type": "Organization", name: "MONTRA", url: site.url },
+    publisher: { "@type": "Organization", name: "PAYLANCE", url: site.url },
     mainEntityOfPage: `${site.url}/blog/${post.slug}`,
   };
 
@@ -146,7 +146,7 @@ export default async function BlogPostPage({
                 </p>
                 <p className="post-author__role">{post.author.role}</p>
                 <p className="post-author__bio">
-                  Part of the MONTRA studio, writing about the parts of personal
+                  Part of the PAYLANCE studio, writing about the parts of personal
                   finance that are usually left to a footnote.
                 </p>
               </div>

@@ -34,9 +34,9 @@ export type Faq = { id: string; question: string; answer: string };
 export const homeFaqs: Faq[] = [
   {
     id: "home-1",
-    question: "Is MONTRA a bank?",
+    question: "Is PAYLANCE a bank?",
     answer:
-      "MONTRA is a financial management platform. Accounts, cards and payments in this demo are simulated; a production deployment would connect to regulated banking partners and payment providers. We never claim otherwise inside the product.",
+      "PAYLANCE is a financial management platform. Accounts, cards and payments in this demo are simulated; a production deployment would connect to regulated banking partners and payment providers. We never claim otherwise inside the product.",
   },
   {
     id: "home-2",
@@ -54,7 +54,7 @@ export const homeFaqs: Faq[] = [
     id: "home-4",
     question: "Do you sell data or show ads?",
     answer:
-      "No. MONTRA makes money from subscriptions, not from advertising or data resale. Your financial activity is never used to train third-party models or sold to brokers.",
+      "No. PAYLANCE makes money from subscriptions, not from advertising or data resale. Your financial activity is never used to train third-party models or sold to brokers.",
   },
   {
     id: "home-5",
@@ -100,7 +100,7 @@ export const pricingFaqs: Faq[] = [
 export const securityFaqs: Faq[] = [
   {
     id: "sec-1",
-    question: "Can MONTRA move money without me?",
+    question: "Can PAYLANCE move money without me?",
     answer:
       "No. Every outbound transfer requires an explicit confirmation, and high-value or new-recipient transfers can require a second factor. Cards carry their own limits.",
   },

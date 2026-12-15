@@ -36,7 +36,7 @@ export function SecurityBand() {
                 Security isn&apos;t a page in the footer.
               </h2>
               <p className="home-security__body">
-                It is the reason the numbers can be trusted. MONTRA is built
+                It is the reason the numbers can be trusted. PAYLANCE is built
                 around least-privilege access, strong authentication by default,
                 and a plain-language commitment to what happens to your data.
               </p>

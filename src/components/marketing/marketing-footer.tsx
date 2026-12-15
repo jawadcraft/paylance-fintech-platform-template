@@ -16,7 +16,7 @@ export function MarketingFooter() {
               Money should feel legible, not loud.
             </p>
             <p className="site-footer__blurb">
-              MONTRA is a digital banking workspace for people and teams:
+              PAYLANCE is a digital banking workspace for people and teams:
               accounts, cards, budgets and payments in one considered place.
             </p>
             <div className="site-footer__newsletter">
@@ -53,7 +53,7 @@ export function MarketingFooter() {
 
         <div className="site-footer__bottom">
           <div className="site-footer__meta">
-            <span className="tabular">© 2026 MONTRA Financial Technologies</span>
+            <span className="tabular">© 2026 PAYLANCE Financial Technologies</span>
             <span className="site-footer__rule" aria-hidden />
             <span>
               <MapPin size={12} aria-hidden />
@@ -73,7 +73,7 @@ export function MarketingFooter() {
             </span>
           </div>
           <p className="site-footer__disclaimer">
-            MONTRA is a product concept. Banking, card and payment experiences
+            PAYLANCE is a product concept. Banking, card and payment experiences
             shown are simulated, and names, quotes and figures are illustrative.
           </p>
         </div>
@@ -83,7 +83,7 @@ export function MarketingFooter() {
         <Marquee duration={70}>
           {Array.from({ length: 3 }).map((_, index) => (
             <span key={index} className="site-footer__marquee-word">
-              MONTRA<span>.</span>
+              PAYLANCE<span>.</span>
             </span>
           ))}
         </Marquee>

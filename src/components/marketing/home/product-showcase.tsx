@@ -235,7 +235,7 @@ function CardsVisual() {
     <div className="home-show__stack">
       <div className="home-show__bankcard">
         <div className="home-show__bankcard-head">
-          <span className="home-show__bankcard-brand">MONTRA</span>
+          <span className="home-show__bankcard-brand">PAYLANCE</span>
           <span className="home-show__bankcard-kind">Virtual · Visa</span>
         </div>
         <p className="home-show__bankcard-number tabular">

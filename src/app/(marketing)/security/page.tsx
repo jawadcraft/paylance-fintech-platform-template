@@ -25,7 +25,7 @@ import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 export const metadata: Metadata = {
   title: "Security",
   description:
-    "How MONTRA approaches account security, fraud prevention, authentication and privacy: passkeys by default, least-privilege access, and no data resale.",
+    "How PAYLANCE approaches account security, fraud prevention, authentication and privacy: passkeys by default, least-privilege access, and no data resale.",
   alternates: { canonical: "/security" },
 };
 
@@ -240,7 +240,7 @@ export default function SecurityPage() {
               </div>
               <div className="sec-fraud__actions">
                 <a
-                  href="mailto:security@montra.pk"
+                  href="mailto:security@paylance.pk"
                   className="sec-fraud__btn sec-fraud__btn--solid"
                 >
                   Report a vulnerability
@@ -331,7 +331,7 @@ export default function SecurityPage() {
               questions.
             </h2>
             <p className="sec-faq__desc">
-              If something is missing here, security@montra.pk reaches a
+              If something is missing here, security@paylance.pk reaches a
               person.
             </p>
           </div>

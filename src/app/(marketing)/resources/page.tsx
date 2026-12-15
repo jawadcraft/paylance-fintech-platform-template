@@ -5,7 +5,7 @@ import { ResourceLibrary } from "@/components/marketing/resource-library";
 export const metadata: Metadata = {
   title: "Resources",
   description:
-    "Guides, templates, webinars and reports from MONTRA on budgeting, business cashflow, freelancing and financial security.",
+    "Guides, templates, webinars and reports from PAYLANCE on budgeting, business cashflow, freelancing and financial security.",
   alternates: { canonical: "/resources" },
 };
 

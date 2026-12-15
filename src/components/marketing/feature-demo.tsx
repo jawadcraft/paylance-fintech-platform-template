@@ -144,7 +144,7 @@ export function FeatureDemo({ variant }: { variant: Feature["demo"] }) {
           {[
             ["Fee", "Rs 0.00"],
             ["Arrives", "Instantly"],
-            ["To", "Maya Chen · MONTRA"],
+            ["To", "Maya Chen · PAYLANCE"],
           ].map(([label, value]) => (
             <div key={label} className="feat-demo__detail-row">
               <dt className="feat-demo__detail-label">{label}</dt>
@@ -165,7 +165,7 @@ export function FeatureDemo({ variant }: { variant: Feature["demo"] }) {
       <Frame label="Card controls" meta="Virtual · 8871">
         <div className="feat-demo__card">
           <div className="feat-demo__card-top">
-            <span className="feat-demo__card-brand">MONTRA</span>
+            <span className="feat-demo__card-brand">PAYLANCE</span>
             <span className="feat-demo__card-network">Visa</span>
           </div>
           <p className="feat-demo__card-number">

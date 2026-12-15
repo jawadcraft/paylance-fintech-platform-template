@@ -3,7 +3,7 @@ import { ResetForm } from "@/components/auth/reset-form";
 
 export const metadata: Metadata = {
   title: "Reset password",
-  description: "Choose a new password for your MONTRA account.",
+  description: "Choose a new password for your PAYLANCE account.",
   alternates: { canonical: "/reset-password" },
 };
 

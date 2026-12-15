@@ -1,9 +1,9 @@
-# MONTRA · Design Direction
+# PAYLANCE · Design Direction
 
 ## Brief
 
 A premium digital banking and financial management platform for individuals,
-freelancers and small teams. The visitor is evaluating whether MONTRA is
+freelancers and small teams. The visitor is evaluating whether PAYLANCE is
 credible enough to hold their money picture, and the one action the marketing
 site must drive is opening an account (or entering the dashboard demo). The
 emotional register is **calm confidence**: precise, private, quietly
@@ -14,7 +14,7 @@ data, and a design system that is consistent between marketing and application.
 
 Existing projects were reviewed for visual direction before designing:
 
-| Project | Direction observed | What MONTRA deliberately avoids |
+| Project | Direction observed | What PAYLANCE deliberately avoids |
 | --- | --- | --- |
 | Finora Finance Dashboard | DM Sans + Fraunces, warm cream/eucalyptus, personal-finance dashboard | Cream background, serif display, same dashboard composition |
 | Velora SaaS Dashboard | Indigo/violet SaaS shell, Tailwind v3, light app UI | Indigo/purple accent, generic SaaS sidebar |
@@ -23,7 +23,7 @@ Existing projects were reviewed for visual direction before designing:
 | Quillora Learning Platform | Custom design-token CSS system | Same token architecture and palette |
 | Caelum / Sable / Nexora / Vespera | Portfolio, studio, innovation, dining identities | Any of their type pairings or hero patterns |
 
-MONTRA is intentionally **charcoal + lime "ledger noir"**, with a light mode
+PAYLANCE is intentionally **charcoal + lime "ledger noir"**, with a light mode
 that reads like a financial report on fresh paper rather than another cream
 editorial site. Typography is Plus Jakarta Sans + Inter, both sans, so the voice
 is fintech-native rather than magazine-native.
@@ -65,7 +65,7 @@ is fintech-native rather than magazine-native.
 
 ## Chosen direction: Ledger Noir
 
-**Why:** it gives MONTRA a distinct identity in this workspace (no cream, no
+**Why:** it gives PAYLANCE a distinct identity in this workspace (no cream, no
 serif, no indigo), scales from an editorial marketing site into a data-dense
 dashboard without a costume change, and lets the lime accent do real signalling
 work instead of decorating gradients.

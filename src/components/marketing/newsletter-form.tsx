@@ -34,7 +34,7 @@ export function NewsletterForm({ className }: { className?: string }) {
   return (
     <form onSubmit={onSubmit} noValidate className={cn("newsletter", className)}>
       <label htmlFor="newsletter-email" className="newsletter__label">
-        The MONTRA note · monthly
+        The PAYLANCE note · monthly
       </label>
       <div className="newsletter__row">
         <input

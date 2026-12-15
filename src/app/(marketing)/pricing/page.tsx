@@ -10,7 +10,7 @@ import { Reveal } from "@/components/motion/reveal";
 export const metadata: Metadata = {
   title: "Pricing",
   description:
-    "MONTRA pricing: a useful free plan, Pro for people running their own money, and Business for teams. Monthly or yearly, cancel anytime.",
+    "PAYLANCE pricing: a useful free plan, Pro for people running their own money, and Business for teams. Monthly or yearly, cancel anytime.",
   alternates: { canonical: "/pricing" },
 };
 
@@ -75,7 +75,7 @@ export default function PricingPage() {
             <div className="price-compare__scroller">
               <table className="price-compare__table">
                 <caption className="sr-only">
-                  MONTRA plan comparison
+                  PAYLANCE plan comparison
                 </caption>
                 <thead className="price-compare__thead">
                   <tr className="price-compare__head-row">

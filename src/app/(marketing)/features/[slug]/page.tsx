@@ -32,7 +32,7 @@ export async function generateMetadata({
     description: feature.short,
     alternates: { canonical: `/features/${feature.slug}` },
     openGraph: {
-      title: `${feature.name} · MONTRA`,
+      title: `${feature.name} · PAYLANCE`,
       description: feature.short,
     },
   };
@@ -79,7 +79,7 @@ export default async function FeatureDetailPage({
                     <FeatureIcon name={feature.icon} className="feat-detail-hero__icon-svg" />
                   </span>
                   <span className="feat-detail-hero__kicker">
-                    {feature.category} · MONTRA product
+                    {feature.category} · PAYLANCE product
                   </span>
                 </div>
                 <h1 className="feat-detail-hero__title display-lg">{feature.name}</h1>

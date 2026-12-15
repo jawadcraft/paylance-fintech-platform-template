@@ -5,7 +5,7 @@ import { BlogIndex } from "@/components/marketing/blog/blog-index";
 export const metadata: Metadata = {
   title: "The Ledger · Blog",
   description:
-    "The MONTRA journal: considered writing on budgeting, business cashflow, subscriptions, security and the design of financial tools.",
+    "The PAYLANCE journal: considered writing on budgeting, business cashflow, subscriptions, security and the design of financial tools.",
   alternates: { canonical: "/blog" },
 };
 
@@ -19,7 +19,7 @@ export default function BlogPage() {
         <div className="blog-masthead">
           <div className="blog-masthead__main">
             <p className="blog-masthead__kicker label">
-              MONTRA Journal
+              PAYLANCE Journal
             </p>
             <h1 className="blog-masthead__title">
               The Ledger<span className="blog-masthead__dot">.</span>

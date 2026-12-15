@@ -17,7 +17,7 @@ export function LogoMark({
     >
       <rect width="32" height="32" rx="9" className="logo__mark-tile" />
       <path
-        d="M9 22V11.5L16 18l7-6.5V22"
+        d="M11 24V8h5.6a5.7 5.7 0 0 1 0 11.4H11"
         className="logo__mark-path"
         strokeWidth="2.4"
         strokeLinecap="round"
@@ -39,9 +39,9 @@ export function Logo({
   href?: string;
 }) {
   return (
-    <Link href={href} className={cn("logo", className)} aria-label="MONTRA home">
+    <Link href={href} className={cn("logo", className)} aria-label="PAYLANCE home">
       <LogoMark tone={tone} className={markClassName} />
-      <span className="logo__word">MONTRA</span>
+      <span className="logo__word">PAYLANCE</span>
     </Link>
   );
 }

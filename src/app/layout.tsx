@@ -21,15 +21,15 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "MONTRA · Free Fintech Dashboard & Digital Banking Website Template",
-    template: "%s · MONTRA",
+    default: "PAYLANCE · Free Fintech Dashboard & Digital Banking Website Template",
+    template: "%s · PAYLANCE",
   },
   description:
-    "MONTRA is a free, open-source fintech dashboard and digital banking website template built with Next.js, TypeScript and Tailwind CSS. Download it, make it yours, or explore the interactive demo.",
-  applicationName: "MONTRA",
+    "PAYLANCE is a free, open-source fintech dashboard and digital banking website template built with Next.js, TypeScript and Tailwind CSS. Download it, make it yours, or explore the interactive demo.",
+  applicationName: "PAYLANCE",
   authors: [{ name: "Jawad Iftikhar", url: "https://www.jawadiftikhar.com" }],
   creator: "Jawad Iftikhar",
-  publisher: "MONTRA",
+  publisher: "PAYLANCE",
   category: "finance",
   keywords: [
     "digital banking",
@@ -57,14 +57,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: siteUrl,
-    siteName: "MONTRA",
-    title: "MONTRA · Free Fintech Dashboard & Banking Website Template",
+    siteName: "PAYLANCE",
+    title: "PAYLANCE · Free Fintech Dashboard & Banking Website Template",
     description:
       "A free, open-source fintech dashboard and banking website template. Accounts, cards, budgets, payments and financial insight in one calm workspace. Download it or try the demo.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "MONTRA · Free Fintech Dashboard & Banking Website Template",
+    title: "PAYLANCE · Free Fintech Dashboard & Banking Website Template",
     description:
       "A free, open-source fintech dashboard and banking website template built with Next.js, TypeScript and Tailwind CSS.",
   },
@@ -84,12 +84,12 @@ export const viewport: Viewport = {
   ],
 };
 
-const themeScript = `(function(){try{var t=localStorage.getItem("montra-theme")||"system";var d=window.matchMedia("(prefers-color-scheme: dark)").matches;var dark=t==="dark"||(t==="system"&&d);var r=document.documentElement;r.classList.toggle("dark",dark);r.style.colorScheme=dark?"dark":"light";}catch(e){}})();`;
+const themeScript = `(function(){try{var t=localStorage.getItem("paylance-theme")||"system";var d=window.matchMedia("(prefers-color-scheme: dark)").matches;var dark=t==="dark"||(t==="system"&&d);var r=document.documentElement;r.classList.toggle("dark",dark);r.style.colorScheme=dark?"dark":"light";}catch(e){}})();`;
 
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  name: "MONTRA",
+  name: "PAYLANCE",
   applicationCategory: "FinanceApplication",
   operatingSystem: "Any",
   description:
@@ -102,9 +102,9 @@ const structuredData = {
     name: "Jawad Iftikhar",
     url: "https://www.jawadiftikhar.com",
   },
-  publisher: { "@type": "Organization", name: "MONTRA", url: siteUrl },
+  publisher: { "@type": "Organization", name: "PAYLANCE", url: siteUrl },
   sameAs: [
-    "https://github.com/jawadiftikhar-dev/montra-fintech-platform",
+    "https://github.com/jawadcraft/paylance-fintech-platform-template",
     "https://www.jawadiftikhar.com",
   ],
 };

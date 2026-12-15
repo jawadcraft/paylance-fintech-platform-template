@@ -24,7 +24,7 @@ import { asset } from "@/lib/asset";
 export const metadata: Metadata = {
   title: "Business",
   description:
-    "MONTRA for business: corporate cards with real limits, team expense management, approval workflows and financial analytics in the same calm workspace.",
+    "PAYLANCE for business: corporate cards with real limits, team expense management, approval workflows and financial analytics in the same calm workspace.",
   alternates: { canonical: "/business" },
 };
 
@@ -54,7 +54,7 @@ export default function BusinessPage() {
           <div className="biz-hero__copy">
             <div className="biz-hero__eyebrow">
               <span className="biz-hero__dot" aria-hidden />
-              MONTRA for business
+              PAYLANCE for business
             </div>
             <h1 className="biz-hero__title display-lg">
               Business money,
@@ -198,7 +198,7 @@ export default function BusinessPage() {
                       <div className="biz-card-stack__inner">
                         <div className="biz-card-stack__top">
                           <span className="biz-card-stack__brand">
-                            MONTRA
+                            PAYLANCE
                           </span>
                           <span className="biz-card-stack__kind">
                             {index === 1 ? "Physical" : "Virtual"}
@@ -337,7 +337,7 @@ export default function BusinessPage() {
               />
               <figcaption className="biz-roles__caption">
                 <span>Spending decisions are better when the whole team can see them.</span>
-                <span>MONTRA · 2026</span>
+                <span>PAYLANCE · 2026</span>
               </figcaption>
             </figure>
             {[

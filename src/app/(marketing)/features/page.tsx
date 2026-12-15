@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Features",
   description:
-    "Smart money management, expense tracking, instant transfers, cards, financial analytics, budgets, automated insight and multi-account management in one MONTRA workspace.",
+    "Smart money management, expense tracking, instant transfers, cards, financial analytics, budgets, automated insight and multi-account management in one PAYLANCE workspace.",
   alternates: { canonical: "/features" },
 };
 

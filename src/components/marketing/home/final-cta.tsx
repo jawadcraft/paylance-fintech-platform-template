@@ -13,7 +13,7 @@ export function FinalCta() {
           <div aria-hidden className="home-cta__decor">
             <div className="home-cta__ring home-cta__ring--lg" />
             <div className="home-cta__ring home-cta__ring--sm" />
-            <span className="home-cta__ghost">M</span>
+            <span className="home-cta__ghost">P</span>
           </div>
 
           <div className="home-cta__content">

@@ -1,15 +1,15 @@
-# MONTRA
+# PAYLANCE
 
 **A free, open-source fintech dashboard and digital banking website template.**
 Built with Next.js, TypeScript, Tailwind CSS, Framer Motion, GSAP, Recharts,
 React Hook Form + Zod and Zustand.
 
-[Live demo](https://jawadiftikhar-dev.github.io/montra-fintech-platform/) ·
-[Source on GitHub](https://github.com/jawadiftikhar-dev/montra-fintech-platform) ·
+[Live demo](https://paylance.jawadiftikhar.com/) ·
+[Source on GitHub](https://github.com/jawadcraft/paylance-fintech-platform-template) ·
 [Design notes](./DESIGN.md) ·
 [Hire the developer](https://www.jawadiftikhar.com#contact)
 
-> MONTRA is a product concept. Banking, card and payment experiences shown are
+> PAYLANCE is a product concept. Banking, card and payment experiences shown are
 > simulated and do not move real money or connect to real bank accounts.
 
 ---
@@ -17,7 +17,7 @@ React Hook Form + Zod and Zustand.
 ## Why this template exists
 
 Most free dashboards are either a bare admin table or a landing page with a
-screenshot of a product. MONTRA is both halves of a real fintech product: a
+screenshot of a product. PAYLANCE is both halves of a real fintech product: a
 complete marketing website **and** an interactive banking dashboard with
 accounts, transactions, cards, budgets, payments, analytics, settings and
 notifications.
@@ -80,8 +80,8 @@ answer.
 ## Run it locally
 
 ```bash
-git clone https://github.com/jawadiftikhar-dev/montra-fintech-platform.git
-cd montra-fintech-platform
+git clone https://github.com/jawadcraft/paylance-fintech-platform-template.git
+cd paylance-fintech-platform
 npm install
 npm run dev          # http://localhost:3000
 ```
@@ -107,16 +107,24 @@ GitHub Pages on every push to `main`.
 2. In **Settings → Pages**, set the source to **GitHub Actions**.
 3. Push to `main` (or run the workflow manually).
 
-The build sets `GITHUB_PAGES=true`, which enables `output: "export"`,
-`basePath` and `trailingSlash` in `next.config.ts` so the site works under
-`https://<user>.github.io/<repo>/`.
+The production site runs on the custom domain
+**[paylance.jawadiftikhar.com](https://paylance.jawadiftikhar.com/)**. The build
+sets `GITHUB_PAGES=true` and `PAGES_CUSTOM_DOMAIN=paylance.jawadiftikhar.com`,
+which enables `output: "export"` and `trailingSlash` in `next.config.ts` while
+leaving `basePath` empty (a custom domain serves the site from the root).
+
+Without a custom domain, remove `PAGES_CUSTOM_DOMAIN` and the build automatically
+uses `/<repo-name>` as the base path for `https://<user>.github.io/<repo>/`.
+
+DNS: create a `CNAME` record for `paylance` pointing at
+`jawadcraft.github.io`, then set the custom domain in the repo's Pages settings.
 
 To test the Pages build locally:
 
 ```powershell
 # Windows PowerShell
 $env:GITHUB_PAGES="true"
-$env:NEXT_PUBLIC_SITE_URL="https://jawadiftikhar-dev.github.io/montra-fintech-platform"
+$env:NEXT_PUBLIC_SITE_URL="https://jawadiftikhar-dev.github.io/paylance-fintech-platform"
 npm run build
 # static output is in ./out
 ```

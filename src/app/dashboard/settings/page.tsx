@@ -160,7 +160,7 @@ export default function SettingsPage() {
   const [sessions, setSessions] = useState([
     { id: "s1", device: "Chrome · Windows", icon: Laptop, lastActive: "Active now", current: true },
     { id: "s2", device: "Safari · iPhone 15", icon: Smartphone, lastActive: "2 hours ago", current: false },
-    { id: "s3", device: "MONTRA desktop · macOS", icon: Monitor, lastActive: "Yesterday", current: false },
+    { id: "s3", device: "PAYLANCE desktop · macOS", icon: Monitor, lastActive: "Yesterday", current: false },
   ]);
 
   function saveProfile() {
@@ -397,7 +397,7 @@ export default function SettingsPage() {
             {tab === "notifications" && (
               <Panel
                 title="Notifications"
-                description="What MONTRA may tell you, and where. Security alerts are recommended on."
+                description="What PAYLANCE may tell you, and where. Security alerts are recommended on."
                 footer={
                   <Button variant="accent" size="sm" onClick={saveNotifications}>
                     Save notifications
@@ -429,7 +429,7 @@ export default function SettingsPage() {
                     />
                     <SettingRow
                       title="Product updates"
-                      description="Occasional notes about new MONTRA features. Never marketing sequences."
+                      description="Occasional notes about new PAYLANCE features. Never marketing sequences."
                       checked={notificationPrefs.product}
                       onChange={(value) => setNotificationPrefs({ ...notificationPrefs, product: value })}
                     />

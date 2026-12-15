@@ -1,5 +1,5 @@
 import { Snowflake, Wifi } from "lucide-react";
-import type { MontraCard } from "@/data/cards";
+import type { PaylanceCard } from "@/data/cards";
 import { cn } from "@/lib/utils";
 
 const tones = {
@@ -14,7 +14,7 @@ export function BankCard({
   compact = false,
   className,
 }: {
-  card: MontraCard;
+  card: PaylanceCard;
   frozen?: boolean;
   compact?: boolean;
   className?: string;
@@ -38,7 +38,7 @@ export function BankCard({
 
       <div className="dash-bank-card__inner">
         <div className="dash-bank-card__top">
-          <span className="dash-bank-card__brand">MONTRA</span>
+          <span className="dash-bank-card__brand">PAYLANCE</span>
           <span className="dash-bank-card__type">
             {card.type} · {card.network}
           </span>

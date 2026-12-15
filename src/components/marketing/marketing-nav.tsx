@@ -254,7 +254,7 @@ export function MarketingNav() {
                 href={site.githubRepo}
                 target="_blank"
                 rel="noreferrer noopener"
-                aria-label="Download MONTRA source on GitHub"
+                aria-label="Download PAYLANCE source on GitHub"
                 title="Download the source on GitHub"
                 className="icon-btn site-actions__github"
               >
@@ -449,7 +449,7 @@ export function MarketingNav() {
                 Download the source
               </a>
               <p className="mobile-menu__note">
-                MONTRA is a product concept. Banking experiences shown are
+                PAYLANCE is a product concept. Banking experiences shown are
                 simulated.
               </p>
             </motion.div>

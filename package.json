@@ -1,14 +1,14 @@
 {
-  "name": "montra-fintech-platform",
+  "name": "paylance-fintech-platform-template",
   "version": "1.0.0",
   "private": true,
-  "description": "MONTRA - a free, open-source fintech dashboard and digital banking website template built with Next.js, TypeScript, Tailwind CSS and Recharts.",
+  "description": "PAYLANCE - a free, open-source fintech dashboard and digital banking website template built with Next.js, TypeScript, Tailwind CSS and Recharts.",
   "author": "Jawad Iftikhar (https://www.jawadiftikhar.com)",
   "license": "MIT",
-  "homepage": "https://jawadiftikhar-dev.github.io/montra-fintech-platform/",
+  "homepage": "https://paylance.jawadiftikhar.com/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jawadiftikhar-dev/montra-fintech-platform.git"
+    "url": "git+https://github.com/jawadcraft/paylance-fintech-platform-template.git"
   },
   "keywords": [
     "fintech",

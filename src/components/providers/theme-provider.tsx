@@ -20,7 +20,7 @@ type ThemeContextValue = {
 };
 
 const ThemeContext = createContext<ThemeContextValue | null>(null);
-const STORAGE_KEY = "montra-theme";
+const STORAGE_KEY = "paylance-theme";
 
 function applyToDocument(theme: Theme): ResolvedTheme {
   const prefersDark = window.matchMedia(

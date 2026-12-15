@@ -11,7 +11,7 @@ import { HomeFaq } from "@/components/marketing/home/home-faq";
 import { FinalCta } from "@/components/marketing/home/final-cta";
 
 export const metadata: Metadata = {
-  title: { absolute: "MONTRA · Free Fintech Dashboard & Banking Website Template" },
+  title: { absolute: "PAYLANCE · Free Fintech Dashboard & Banking Website Template" },
   description:
     "Download a free, open-source fintech dashboard and digital banking website template built with Next.js, TypeScript and Tailwind CSS. Explore accounts, cards, budgets, payments and analytics in a live demo.",
   alternates: { canonical: "/" },

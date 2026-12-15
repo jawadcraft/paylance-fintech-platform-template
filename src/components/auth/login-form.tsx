@@ -42,8 +42,8 @@ export function LoginForm() {
   }
 
   function fillDemo() {
-    setValue("email", "demo@montra.pk", { shouldValidate: true });
-    setValue("password", "montra-demo", { shouldValidate: true });
+    setValue("email", "demo@paylance.pk", { shouldValidate: true });
+    setValue("password", "paylance-demo", { shouldValidate: true });
   }
 
   return (
@@ -53,7 +53,7 @@ export function LoginForm() {
         Welcome back
       </p>
       <h1 className="auth-form__title">
-        Sign in to MONTRA.
+        Sign in to PAYLANCE.
       </h1>
       <p className="auth-form__lede">
         Your accounts, cards and budgets in one clear view.
@@ -131,7 +131,7 @@ export function LoginForm() {
       </div>
 
       <p className="auth-form__switch">
-        New to MONTRA?{" "}
+        New to PAYLANCE?{" "}
         <Link href="/signup" className="auth-form__switch-link">
           Create an account
         </Link>

@@ -1,6 +1,6 @@
 export type CardTone = "obsidian" | "lime" | "frost";
 
-export type MontraCard = {
+export type PaylanceCard = {
   id: string;
   name: string;
   type: "physical" | "virtual";
@@ -15,7 +15,7 @@ export type MontraCard = {
   accountId: string;
 };
 
-export const cards: MontraCard[] = [
+export const cards: PaylanceCard[] = [
   {
     id: "card-obsidian",
     name: "Obsidian Debit",

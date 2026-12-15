@@ -66,7 +66,7 @@ export function Hero() {
         <div className="home-hero__glow home-hero__glow--accent" />
         <div className="home-hero__glow home-hero__glow--gold" />
         <span data-parallax="ghost" className="home-hero__ghost">
-          M
+          P
         </span>
       </div>
 
@@ -98,7 +98,7 @@ export function Hero() {
               transition={{ duration: 0.7, delay: 0.32, ease: EASE }}
               className="home-hero__lede"
             >
-              MONTRA brings accounts, cards, budgets and business spending into
+              PAYLANCE brings accounts, cards, budgets and business spending into
               one calm workspace, with the numbers already thought through.
             </motion.p>
 

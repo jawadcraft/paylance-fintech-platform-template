@@ -1,19 +1,19 @@
 import { create } from "zustand";
 import { budgets as seedBudgets, type Budget } from "@/data/budgets";
-import { cards as seedCards, type MontraCard } from "@/data/cards";
+import { cards as seedCards, type PaylanceCard } from "@/data/cards";
 import { notifications as seedNotifications } from "@/data/notifications";
 import { transfers as seedTransfers, type Transfer } from "@/data/payments";
 
 type BankState = {
   frozenCards: Record<string, boolean>;
   cardLimits: Record<string, number>;
-  extraCards: MontraCard[];
+  extraCards: PaylanceCard[];
   readNotifications: string[];
   budgets: Budget[];
   transfers: Transfer[];
   toggleCardFreeze: (id: string) => void;
   setCardLimit: (id: string, limit: number) => void;
-  addCard: (card: MontraCard) => void;
+  addCard: (card: PaylanceCard) => void;
   setNotificationRead: (id: string, read: boolean) => void;
   markAllNotificationsRead: () => void;
   addBudget: (budget: Budget) => void;

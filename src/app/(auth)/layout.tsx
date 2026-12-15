@@ -21,7 +21,7 @@ export default function AuthLayout({
       </header>
       <main className="auth-shell__main">{children}</main>
       <footer className="auth-shell__footer shell">
-        <span>© 2026 MONTRA Financial Technologies</span>
+        <span>© 2026 PAYLANCE Financial Technologies</span>
         <span>Demo experience · banking is simulated</span>
       </footer>
     </div>

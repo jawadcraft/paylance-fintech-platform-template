@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Talk to the MONTRA team about personal banking, business accounts, security or anything else. A real person replies within one business day.",
+    "Talk to the PAYLANCE team about personal banking, business accounts, security or anything else. A real person replies within one business day.",
   alternates: { canonical: "/contact" },
 };
 
@@ -83,10 +83,10 @@ export default function ContactPage() {
               <p className="contact-security__text">
                 Please email{" "}
                 <a
-                  href="mailto:security@montra.pk"
+                  href="mailto:security@paylance.pk"
                   className="contact-security__link"
                 >
-                  security@montra.pk
+                  security@paylance.pk
                 </a>{" "}
                 rather than using this form. We acknowledge reports within two
                 business days.

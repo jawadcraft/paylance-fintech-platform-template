@@ -65,7 +65,7 @@ export default function AnalyticsPage() {
   const maxMerchant = Math.max(...topMerchants.map((merchant) => merchant.amount));
 
   function exportReport() {
-    downloadCsv("montra-analytics.csv", [
+    downloadCsv("paylance-analytics.csv", [
       ["Month", "Income", "Expenses", "Net"],
       ...data.map((point) => [
         point.label,

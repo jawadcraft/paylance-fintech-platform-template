@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { brand } from "@/lib/brand";
 
-export const alt = "MONTRA · Free fintech dashboard and banking website template";
+export const alt = "PAYLANCE · Free fintech dashboard and banking website template";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export const dynamic = "force-static";
@@ -62,10 +62,10 @@ export default function OpengraphImage() {
               fontWeight: 800,
             }}
           >
-            M
+            P
           </div>
           <span style={{ fontSize: 24, letterSpacing: "0.22em", fontWeight: 700 }}>
-            MONTRA
+            PAYLANCE
           </span>
         </div>
 
@@ -112,7 +112,7 @@ export default function OpengraphImage() {
             fontSize: 17,
           }}
         >
-          <span>montra.pk</span>
+          <span>paylance.pk</span>
           <div style={{ display: "flex", gap: 26 }}>
             <span style={{ color: ink }}>Personal</span>
             <span>Business</span>

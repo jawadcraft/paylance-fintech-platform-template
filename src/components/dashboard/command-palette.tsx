@@ -175,7 +175,7 @@ export function CommandPalette() {
                 <span>↑↓ to move</span>
                 <span>↵ to open</span>
               </span>
-              <span>MONTRA demo</span>
+              <span>PAYLANCE demo</span>
             </div>
           </motion.div>
         </div>

@@ -130,7 +130,7 @@ export default function PaymentsPage() {
   }
 
   function exportHistory() {
-    downloadCsv("montra-transfers.csv", [
+    downloadCsv("paylance-transfers.csv", [
       ["Date", "Recipient", "Amount", "Status", "Note"],
       ...transfers.map((transfer) => [
         transfer.date,

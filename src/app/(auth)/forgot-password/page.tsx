@@ -3,7 +3,7 @@ import { ForgotForm } from "@/components/auth/forgot-form";
 
 export const metadata: Metadata = {
   title: "Forgot password",
-  description: "Reset your MONTRA password with a single-use email link.",
+  description: "Reset your PAYLANCE password with a single-use email link.",
   alternates: { canonical: "/forgot-password" },
 };
 

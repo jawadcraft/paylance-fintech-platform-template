@@ -164,7 +164,7 @@ export default function BudgetsPage() {
         <EmptyState
           className="dash-budgets__empty"
           title="No budgets yet"
-          description="Create your first limit and MONTRA will track it against every charge."
+          description="Create your first limit and PAYLANCE will track it against every charge."
           icon={Target}
           action={
             <Button variant="accent" size="sm" onClick={() => setModalOpen(true)}>

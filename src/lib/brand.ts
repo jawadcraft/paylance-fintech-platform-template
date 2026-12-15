@@ -7,7 +7,7 @@
  * mode, one saturated cobalt accent and a warm clay secondary.
  */
 export const brand = {
-  name: "MONTRA",
+  name: "PAYLANCE",
   dark: {
     bg: "#070B14",
     surface: "#0E1524",

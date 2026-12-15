@@ -4,7 +4,7 @@ export type NotificationCategory =
   | "product"
   | "insights";
 
-export type MontraNotification = {
+export type PaylanceNotification = {
   id: string;
   title: string;
   body: string;
@@ -13,7 +13,7 @@ export type MontraNotification = {
   read: boolean;
 };
 
-export const notifications: MontraNotification[] = [
+export const notifications: PaylanceNotification[] = [
   {
     id: "ntf-1",
     title: "Large purchase on Obsidian Debit",

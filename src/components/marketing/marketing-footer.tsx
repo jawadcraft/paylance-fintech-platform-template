@@ -70,6 +70,7 @@ export function MarketingFooter() {
               <a href={site.author.url} target="_blank" rel="noreferrer noopener">
                 Jawad Iftikhar
               </a>
+                <a href="https://docs.jawadiftikhar.com/docs/paylance.html">Documentation</a>
             </span>
           </div>
           <p className="site-footer__disclaimer">

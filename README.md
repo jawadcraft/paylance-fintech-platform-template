@@ -2,6 +2,7 @@
 
 [![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/paylance-fintech-platform-template/archive/refs/heads/main.zip)
 Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/paylance-fintech-platform-template).
+> **Full documentation:** [docs.jawadiftikhar.com/docs/paylance.html](https://docs.jawadiftikhar.com/docs/paylance.html) - setup, customisation, deployment and connecting real data.
 
 **A free, open-source fintech dashboard and digital banking website template.**
 Built with Next.js, TypeScript, Tailwind CSS, Framer Motion, GSAP, Recharts,
